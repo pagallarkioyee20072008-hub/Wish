@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Seher Jani 💖</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff69b4,#ff1493,#ff85c1);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;9
+}
+
+.container{
+text-align:center;
+}
+
+button{
+padding:18px 40px;
+font-size:22px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+background:white;
+color:#ff1493;
+font-weight:bold;
+box-shadow:0 0 25px #fff;
+animation:glow 1.5s infinite alternate;
+}
+
+@keyframes glow{
+from{
+box-shadow:0 0 10px white;
+}
+to{
+box-shadow:0 0 40px hotpink;
+}
+}
+
+.card{
+display:none;
+width:90%;
+max-width:700px;
+height:80vh;
+overflow:auto;
+background:white;
+padding:25px;
+border-radius:20px;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+box-shadow:0 0 30px rgba(0,0,0,.3);
+}
+
+h1{
+color:#ff1493;
+margin-bottom:20px;
+}
+
+p{
+font-size:18px;
+line-height:1.8;
+color:#444;
+white-space:pre-wrap;
+}
+
+.close{
+margin-top:20px;
+padding:12px 30px;
+background:#ff1493;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+}
+
+.heart{
+position:absolute;
+font-size:22px;
+animation:fall 6s linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px);
+opacity:1;
+}
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+<button onclick="openCard()">🎁 Open Birthday Surprise 💖</button>
+</div>
+
+<div class="card" id="card">
+
+<h1>🎂 Happy Birthday Seher Jani 💖</h1>
+
+<p>
+
+𝐇𝐚𝐩𝐩𝐲 𝐁𝐢𝐫𝐭𝐡𝐝𝐚𝐲 𝐭𝐨 𝐌𝐲 𝐁𝐞𝐬𝐭𝐢𝐞𝐞💗😘
+
+🥳 Happy Birthday, my soul sister ❤️
+
+یاد ہے وہ پہلا دن جب ہم ملے...
+اور آج تک ہر ہنسی، ہر راز،
+اور ہر پاگل پن ہماری دوستی کو خاص بناتا رہا۔
+
+You're the one who turns my bad days into smiles,
+and fills my life with happiness.
+
+Grateful for every late night call,
+every secret,
+every beautiful memory.
+
+May Allah bless you with endless happiness,
+success,
+good health,
+peace,
+and all the dreams hidden in your heart.
+
+You're not just my bestie,
+You're my sister,
+my safe place,
+my happiness.
+
+Stay blessed.
+Stay happy.
+Keep smiling forever.
+
+Happy Birthday once again
+Seher Jani ❤️🥹🎂🎉
+
+</p>
+
+<button class="close" onclick="closeCard()">Close ❤️</button>
+
+</div>
+
+<script>
+
+function openCard(){
+document.getElementById("card").style.display="block";
+}
+
+function closeCard(){
+document.getElementById("card").style.display="none";
+}
+
+function heart(){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="💖";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDuration=(3+Math.random()*4)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},7000);
+
+}
+
+setInterval(heart,250);
+
+</script>
+
+</body>
+</html>
